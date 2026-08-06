@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidSnapAI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"
+<body>
+   <nav>
+       <a href="/">Home</a>
+       <a href="/create">Create</a>
+       <a href="/gallery">Gallery</a>
+   </nav>
+
+    <hr>
+
+    {% block content %}
+
+    {% endblock %}
+    
+    <hr>
+    
+    <footer>
+           © 2026 VidSnapAI
+    </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+<section class="container">
+
+    <h1>Create AI Reel</h1>
+
+
+  <form>
+
+        <label>Prompt</label>
+
+        <br>
+
+        <textarea></textarea>
+
+        <br><br>
+
+        <label>Upload Image</label>
+
+        <br>
+
+        <input type="file">
+
+        <br><br>
+
+        <label>Voice</label>
+
+        <br>
+
+        <select>
+
+            <option>Male</option>
+
+            <option>Female</option>
+
+        </select>
+
+        <br><br>
+
+        <button>
+
+            Generate Reel
+
+        </button>
+
+  </form>
+</section>
+
+
+
+{% endblock %}
