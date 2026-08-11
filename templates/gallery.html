@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Gallery</h1>
+
+{% for image in images %}
+
+    <img src="{{ url_for('uploaded_file', filename=image) }}"
+         alt="{{ image }}"
+         width="300">
+
+{% endfor %}
+
+{% endblock %}

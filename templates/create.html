@@ -8,13 +8,15 @@
     <h1>Create AI Reel</h1>
 
 
-  <form>
+   <form action="{{ url_for('create') }}"
+       method="POST"
+       enctype="multipart/form-data">
 
         <label>Prompt</label>
 
         <br>
 
-        <textarea></textarea>
+       <textarea name="prompt"></textarea>
 
         <br><br>
 
@@ -22,7 +24,7 @@
 
         <br>
 
-        <input type="file">
+        <input type="file" name="images" multiple accept="image/*">
 
         <br><br>
 
@@ -30,17 +32,17 @@
 
         <br>
 
-        <select>
+        <select name="voice">
 
-            <option>Male</option>
+            <option value="male">Male</option>
 
-            <option>Female</option>
+            <option value="female">Female</option>
 
         </select>
 
         <br><br>
 
-        <button>
+        <button type="submit">
 
             Generate Reel
 
