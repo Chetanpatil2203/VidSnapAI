@@ -1,7 +1,11 @@
+# Test audio files
+test_elevenlabs.mp3
+test_voice.mp3
+
+# Environment and generated files
+.env
+.venv/
 venv/
 __pycache__/
-*.pyc
-.env
-.vscode/
 uploads/
-*.mp3
+*.pyc
