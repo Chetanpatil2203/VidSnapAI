@@ -64,3 +64,33 @@ Never commit your `.env` file to GitHub.
 ## Author
 
 Chetan Patil
+
+### Backend Development Progress
+
+- [x] Migrated frontend routes from Flask to FastAPI
+- [x] Integrated Jinja2 templates
+- [x] Configured static file serving
+- [x] Created PostgreSQL database
+- [x] Installed SQLAlchemy 2 and Psycopg
+- [x] Configured database connection using environment variables
+- [x] Created Generation ORM model
+- [x] Prepared database table creation script
+
+### Current Architecture
+
+- **Backend:** FastAPI
+- **Database:** PostgreSQL
+- **ORM:** SQLAlchemy 2
+- **Database Driver:** Psycopg
+- **Template Engine:** Jinja2
+- **Package Manager:** uv
+
+### Upcoming Features
+
+- [ ] Save generation requests in PostgreSQL
+- [ ] Multiple image uploads
+- [ ] Gemini AI integration
+- [ ] ElevenLabs voice generation
+- [ ] Faster Whisper transcription
+- [ ] MoviePy video generation
+- [ ] Deployment
